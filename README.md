@@ -1,8 +1,56 @@
-# Alethe no Windows: da issue à PR
+<div align="center">
 
-Laboratório em português para usar **Codex + Alethe + GitHub Projects** em um projeto de exemplo, sem acesso a dados reais, sem produção e sem API paga obrigatória. A conta usada no Codex precisa ter acesso e cota disponível. O Alethe é um projeto independente, não um recurso nativo do GitHub nem da OpenAI.
+# Alethe no Windows
+### Da issue no GitHub à primeira PR revisada com Codex
 
-**Trilha:** instalar → provar que o Codex consegue escrever → criar dois cards → executar dois workers → revisar → abrir PR → acompanhar o quadro.
+**Guia prático em português · Laboratório fictício · Windows + PowerShell**
+
+[Começar do zero](#comece-aqui) · [Ver o fluxo](#visão-do-fluxo) · [Executar o laboratório](docs/LABORATORIO.md) · [Solucionar problemas](docs/OPERACAO.md)
+
+</div>
+
+> **Você vai fazer:** preparar o Windows, criar duas issues na sua cópia, atribuir um modelo e um escopo a cada worker, rodar em paralelo e levar o resultado revisado até uma PR. O código da loja fictícia não precisa de banco de dados, Docker nem serviços externos.
+
+> **Você não vai fazer:** publicar em produção, passar credenciais aos workers nem deixar um bot fazer merge só porque ele disse que terminou. A execução usa a conta e a cota disponíveis no seu Codex.
+
+## Comece aqui
+
+| Se você quer… | Vá direto para… | Como sabe que deu certo |
+|---|---|---|
+| Entender a solução antes de instalar | [Visão do fluxo](#visão-do-fluxo) e [diagramas UML](docs/ARQUITETURA.md) | Você distingue quem prepara, executa, revisa e publica |
+| Configurar um Windows novo | [Instalação](#1-faça-sua-cópia) | O Codex grava `ESCRITA-OK` e o Alethe reconhece a CLI |
+| Fazer uma primeira entrega real | [Laboratório guiado](docs/LABORATORIO.md) | Dois arquivos isolados, testes conferidos e PRs na sua cópia |
+| Entender uma tela ou mensagem | [Galeria comentada](docs/GALERIA.md) | Você sabe distinguir plano, execução, entrega e aceite |
+| Adaptar para a equipe | [Operação e falhas](docs/OPERACAO.md) | O quadro reflete o trabalho real, sem reexecutar cards aceitos |
+
+## Visão do fluxo
+
+```mermaid
+flowchart LR
+    I["1 · Issue pronta<br/>Objetivo e critérios de aceite"] --> L["2 · Lead planeja<br/>Escopo, modelo e esforço"]
+    L --> D{"3 · Prévia válida?"}
+    D -->|Não| L
+    D -->|Sim| A["4 · Alethe inicia<br/>dois workers"]
+    A --> W1["Worker A<br/>Worktree de desconto"]
+    A --> W2["Worker B<br/>Worktree de estoque"]
+    W1 --> R["5 · Revisão<br/>Diff, testes e ressalvas"]
+    W2 --> R
+    R -->|Ajustes| L
+    R -->|Aprovada| P["6 · PR e CI<br/>Verificação do commit"]
+    P --> K["7 · GitHub Projects<br/>Done só após o aceite"]
+```
+
+**Issue** é o card que descreve o resultado e o aceite. **Worker** é a execução de um agente em uma tarefa. **Skill** é um guia de como fazer uma tarefa; não é outro worker. **Worktree** é outra pasta com o mesmo histórico Git, usada para isolar alterações. **PR** é o pedido de revisão de uma mudança. **CI** é a bateria de verificações automatizadas da PR.
+
+<table>
+<tr><th>Papel</th><th>Responsabilidade</th><th>Escolha de modelo</th></tr>
+<tr><td>Lead</td><td>Delimita escopo, resolve dependências e decide o que aproveitar.</td><td>Suba o esforço só para decisões complexas.</td></tr>
+<tr><td>Scout</td><td>Lê código e aponta fontes, riscos e dependências. Não escreve.</td><td>Modelo leve, esforço baixo.</td></tr>
+<tr><td>Builder</td><td>Implementa e testa dentro de uma worktree isolada.</td><td>Leve para mudanças mecânicas, intermediário para lógica.</td></tr>
+<tr><td>Revisor</td><td>Confere se o diff e os testes provam os critérios. Não revisa sua própria entrega.</td><td>Use esforço maior quando o impacto justificar.</td></tr>
+</table>
+
+O [Alethe](https://github.com/Kc1t/alethe-orchestrate-skill) é uma ferramenta independente: organiza execuções e evidências locais. Ele não substitui o Codex, não cria credenciais e não mantém o GitHub Projects atualizado sozinho.
 
 ## 1. Faça sua cópia
 Use **Fork** no GitHub ou clone o original e publique em um repositório seu. O original é uma edição de referência: para mudar, experimentar ou abrir issues, use sua cópia. Clonar/baixar não copia o quadro, as issues ou as permissões.
@@ -56,21 +104,48 @@ python $Alethe usage
 
 Se fechar o PowerShell, reexecute as três atribuições a partir de `$Alethe`. A pasta do Alethe fica ignorada pelo Git; este repositório não redistribui seu código. O arquivo de política de exemplo oferece limites de partida, não é garantia de custo ou duração no provedor.
 
-## 4. Crie duas issues e rode a primeira dupla
+## 4. Rode a primeira dupla
 
-Abra [o passo a passo do laboratório](docs/LABORATORIO.md). Nele estão as duas issues prontas para copiar, a montagem do plano, os comandos de revisão e o caminho até a PR. Para adaptar a um projeto real, leia [a operação do quadro e da fila](docs/OPERACAO.md).
+As duas issues do exercício são independentes: **calcular desconto** e **avisar quando repor estoque**. Cada worker altera um arquivo diferente. A [receita completa do laboratório](docs/LABORATORIO.md) tem os critérios de aceite, comandos para montar o plano, revisão de diff, testes e abertura das PRs na sua cópia.
 
-| Papel | O que faz | Modelo |
+| Verificação | Onde olhar | Erro comum |
 |---|---|---|
-| Lead | Divide escopo, escolhe modelos e revisa a entrega | Mais robusto só quando a decisão exige |
-| Scout | Encontra fontes, dependências e lacunas; não escreve | Leve, esforço baixo |
-| Builder | Implementa em worktree isolada e testa | Leve em tarefa mecânica; intermediário em lógica |
-| Revisor | Compara o diff com os critérios e valida o commit | Independente do autor; aumenta o esforço se houver risco |
+| Ambiente | `codex --version`, login e arquivo de prova | CLI encontrada, mas a sessão não consegue gravar |
+| Plano | `validate` e `dry-run`: dois workers, modelos definidos, isolamento ativo | Confundir prévia com execução |
+| Execução | `state.json`, diff e relatório HTML | Ver “concluído” no worker e fechar o card sem revisar |
+| Publicação | Arquivos esperados, testes, PR e CI no mesmo commit | Publicar mudança fora do escopo ou usar CI de SHA antigo |
+| Quadro | Status confirmado no GitHub Projects | Marcar Done quando ainda falta aceite |
 
-Não fixe nomes de modelos de outra conta: confira os elegíveis no seu Codex. Comece com **dois workers no máximo**, escopos sem arquivos compartilhados e uma alternativa mais leve ou sequencial quando houver congestionamento. Não trate estimativa do prompt, tokens de cache, uso da assinatura e custo de API como a mesma coisa. Não autorize troca automática de provedor por padrão.
+### O que você deve ver no PowerShell
 
-## O que fica manual nesta edição
+![Painel de evidência do laboratório: plano válido, dois workers em paralelo e sem execução iniciada](docs/imagens/01-previa.svg)
 
-O Alethe inicia workers, separa worktrees, registra resultados e pode gerar relatório. O laboratório **não** é um serviço permanente, não lê o GitHub Projects automaticamente, não empurra código por conta própria e não recupera qualquer interrupção sozinho. O Lead verifica a evidência, publica o trabalho revisado e atualiza o quadro. Nada aqui faz deploy. O roteiro ensina como evoluir esse processo sem fingir que uma simulação é execução real.
+*Painel reconstituído da prévia verificada no Windows. Não contém logs de conta. Para ler a evidência e ver a próxima tela, abra a [galeria comentada](docs/GALERIA.md).*
 
-Fontes: [Alethe em português](https://github.com/Kc1t/alethe-orchestrate-skill/blob/main/README.pt-BR.md) · [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) · [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects) · [Git worktree](https://git-scm.com/docs/git-worktree) · [Repositório arquivado](https://docs.github.com/en/repositories/archiving-a-github-repository/archiving-repositories).
+## 5. Leve a entrega para o GitHub
+
+1. **Revise a worktree**: confira o diff, arquivos novos e o resultado dos testes. Se o worker reportou ressalvas, registre-as no card.
+2. **Publique só o recorte aceito** em uma branch da sua cópia, abra PR e associe a issue com `Refs #N`.
+3. **Atualize o quadro**: Ready antes de começar, In progress enquanto executa, In review com PR pronta para avaliação. Done apenas quando a issue inteira for aceita.
+4. **Depois do merge**, confira a evidência final e feche a issue, se todos os critérios tiverem sido cumpridos. A próxima fase pode depender dessa prova.
+
+Nesta edição, a leitura do quadro, a publicação e a mudança de status **são feitas pelo Lead**. Não há serviço em segundo plano ou retomada automática após reinício. Se uma tentativa falhar, mantenha as evidências e retome só o card não entregue. A [documentação de operação](docs/OPERACAO.md) explica como evoluir para uma fila persistente sem duplicar trabalho.
+
+## Mapa do repositório
+
+| Caminho | Conteúdo |
+|---|---|
+| [docs/LABORATORIO.md](docs/LABORATORIO.md) | Exercício reproduzível com duas issues e critérios de aceite |
+| [docs/ARQUITETURA.md](docs/ARQUITETURA.md) | Diagramas UML de sequência e estados; responsabilidades e limites |
+| [docs/GALERIA.md](docs/GALERIA.md) | Telas explicadas, com evidência de prévia e exemplo de acompanhamento |
+| [docs/OPERACAO.md](docs/OPERACAO.md) | Troubleshooting, retomada, orçamento, permissão e operação contínua |
+| [AGENTS.md](AGENTS.md) e [skill do lab](.agents/skills/lab-qualidade/SKILL.md) | Instruções de escopo, qualidade e entrega |
+| [lab/](lab/) e [exemplos/](exemplos/) | Lojinha fictícia, política local e exemplo opcional de CI |
+
+## O que foi verificado
+
+- Clone sem credencial do repositório público em Windows, em pasta separada.
+- Os dois doctests iniciais do exercício passaram.
+- O plano passou em `validate` e `dry-run` com dois workers isolados e modelos diferentes. **Não foram disparados workers no laboratório público.** A conta, os modelos e as cotas ainda precisam ser validados por quem reproduzir o exercício.
+
+Referências: [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) · [Alethe em português](https://github.com/Kc1t/alethe-orchestrate-skill/blob/main/README.pt-BR.md) · [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects) · [Git worktree](https://git-scm.com/docs/git-worktree).
