@@ -1,0 +1,7 @@
+.local/
+.alethe/
+.agents/skills/alethe/
+.env
+.env.*
+__pycache__/
+*.pyc
