@@ -9,6 +9,16 @@
 
 </div>
 
+## E se o projeto continuasse enquanto você aproveita o fim de semana?
+
+Imagine a cena. É sexta-feira. Você já documentou seu software web ou mobile: objetivos, regras de negócio, requisitos e critérios de aceite. Definiu as frentes de trabalho, distribuiu os cards entre os perfis de front-end, back-end, UX/UI e qualidade de software (SQA) e conectou a IA escolhida. Com o trabalho bem definido, você deixa a execução em um ambiente que continua ligado e vai curtir o fim de semana com a família.
+
+No domingo à noite, em vez de abrir várias conversas para descobrir onde cada agente parou, você recebe uma notícia: **“A versão está pronta para você testar. As funcionalidades previstas estão operacionais, e aqui estão as PRs e os testes que comprovam a entrega.”** Você volta para validar o produto, não para repassar instruções de um chat para outro.
+
+É esse o patamar que quero ajudar você a construir na engenharia de software na era da IA. Neste guia, uso o Alethe e o Codex no Windows para mostrar o caminho: transformar documentação em tarefas executáveis, coordenar agentes e skills, revisar o que eles produzem e acompanhar os resultados no GitHub. Você pode avaliar alternativas como Claude Code ou ferramentas que usam DeepSeek, conforme a compatibilidade com o seu ambiente. O laboratório começa com duas issues e revisão explícita. A operação autônoma do cenário acima exige uma fila persistente, retomada após falhas e validação das entregas; não vem pronta nesta edição.
+
+Preparei este material com cuidado para usar nos meus próprios projetos e estou compartilhando com vocês. **A cada descoberta, pretendo incorporar o que funcionar.** Acompanhe o [histórico de atualizações](https://github.com/FabioCerqueiraGit/guia-alethe-windows/commits/main/) para ver o que evoluiu. Bom laboratório!
+
 > **Você vai fazer:** preparar o Windows, criar duas issues na sua cópia, atribuir um modelo e um escopo a cada worker, rodar em paralelo e levar o resultado revisado até uma PR. O código da loja fictícia não precisa de banco de dados, Docker nem serviços externos.
 
 > **Você não vai fazer:** publicar em produção, passar credenciais aos workers nem deixar um bot fazer merge só porque ele disse que terminou. A execução usa a conta e a cota disponíveis no seu Codex.
