@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" role="img" aria-labelledby="titulo detalhe"><title id="titulo">Visualização horizontal da rodada</title><desc id="detalhe">Mockup de dois cards. Card A em execução e card B aguardando revisão. Tokens não informados.</desc><rect width="1040" height="390" rx="24" fill="#0e1928"/><rect x="25" y="26" width="990" height="338" rx="16" fill="#17283b" stroke="#49637e"/>
+<g font-family="Segoe UI, sans-serif" fill="#edf5ff">
+<text x="54" y="70" font-size="25" font-weight="700">Painel da rodada</text>
+<text x="54" y="103" font-size="14" fill="#b5c9dd">MOCKUP DIDÁTICO · NÃO REPRESENTA UMA EXECUÇÃO REAL</text>
+<text x="54" y="145" font-size="14">ISSUE</text><text x="381" y="145" font-size="14">WORKER</text><text x="671" y="145" font-size="14">MÉTRICAS POR WORKER</text>
+<path d="M300 199H370 M581 199H660" stroke="#79b8f4" stroke-width="3"/>
+<path d="M300 287H370 M581 287H660" stroke="#80e3c4" stroke-width="3"/>
+<g fill="#20374f"><rect x="50" y="167" width="250" height="65" rx="10"/><rect x="370" y="167" width="211" height="65" rx="10"/><rect x="660" y="167" width="330" height="65" rx="10"/><rect x="50" y="255" width="250" height="65" rx="10"/><rect x="370" y="255" width="211" height="65" rx="10"/><rect x="660" y="255" width="330" height="65" rx="10"/></g>
+<g font-size="16" font-weight="600"><text x="66" y="206">A · Calcular desconto</text><text x="386" y="206">Builder A · Codex</text><text x="676" y="191" fill="#79b8f4">Em execução · 0/1 tarefa</text><text x="66" y="294">B · Sugerir reposição</text><text x="386" y="294">Builder B · Codex</text><text x="676" y="279" fill="#80e3c4">Aguardando revisão · 1/1 tarefa</text></g>
+<g font-size="13" fill="#b5c9dd"><text x="676" y="214">Modelo intermediário · tokens não informados</text><text x="676" y="302">Modelo leve · tokens não informados</text><text x="54" y="344">Tarefa do worker entregue não significa issue aceita.</text></g></g></svg>
