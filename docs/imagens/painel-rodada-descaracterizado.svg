@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-labelledby="t d">
+<title id="t">Painel de orquestração Alethe com dados fictícios</title>
+<desc id="d">Duas issues de um laboratório de loja, ligadas aos seus workers Codex e à coluna de evidências, modelos e consumo ilustrativo.</desc>
+<defs><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#344d67"/></pattern></defs>
+<rect width="1080" height="580" rx="20" fill="#0e1824"/><rect width="1080" height="580" rx="20" fill="url(#grid)"/>
+<g font-family="Segoe UI, system-ui, sans-serif" fill="#f2f7ff">
+<rect x="20" y="18" width="1040" height="130" rx="16" fill="#223145" stroke="#4b6682"/>
+<text x="41" y="47" fill="#a9c4e2" font-size="13" font-weight="700" letter-spacing="1">LABORATÓRIO DE LOJA · ALETHE</text>
+<rect x="835" y="31" width="198" height="27" rx="13" fill="#112a33" stroke="#62a999"/>
+<text x="934" y="49" text-anchor="middle" fill="#a5e9da" font-size="12" font-weight="700" letter-spacing="1">DADOS FICTÍCIOS</text>
+<text x="39" y="88" font-size="32" font-weight="750">Primeira rodada de desenvolvimento</text>
+<text x="41" y="121" font-size="16" fill="#d0e0f0">Dois cards independentes, com modelos distintos e trabalho isolado por worktree.</text>
+<g fill="#bcd1e8" font-size="13" font-weight="700" letter-spacing="1.2"><text x="26" y="180">ISSUE E PR</text><text x="359" y="180">WORKER</text><text x="588" y="180">MODELO, CONSUMO E EVIDÊNCIAS</text></g>
+<g fill="none" stroke="#65cfb2" stroke-width="2"><path d="M320 272h31m202 0h31"/><path d="M320 446h31m202 0h31"/></g>
+<g fill="#65cfb2"><circle cx="350" cy="272" r="4"/><circle cx="583" cy="272" r="4"/><circle cx="350" cy="446" r="4"/><circle cx="583" cy="446" r="4"/></g>
+<g fill="#223145" stroke="#4b6682"><rect x="20" y="224" width="300" height="96" rx="14"/><rect x="351" y="230" width="202" height="84" rx="14"/><rect x="584" y="195" width="476" height="154" rx="14"/><rect x="20" y="398" width="300" height="96" rx="14"/><rect x="351" y="404" width="202" height="84" rx="14"/><rect x="584" y="369" width="476" height="154" rx="14"/></g>
+<g font-size="14" fill="#a9d9ff"><text x="39" y="252">Issue #101 · PR #201</text><text x="39" y="426">Issue #102 · PR #202</text></g>
+<g font-size="18" font-weight="700"><text x="39" y="281">Calcular desconto do pedido</text><text x="39" y="455">Avisar quando repor estoque</text></g>
+<g font-size="13" fill="#bfd2e7"><text x="39" y="303">Back-end · mudança e testes</text><text x="39" y="477">Back-end · mudança e testes</text></g>
+<g fill="#14263a" stroke="#78a6cf"><rect x="368" y="250" width="36" height="36" rx="9"/><rect x="368" y="424" width="36" height="36" rx="9"/></g>
+<g fill="#a9d9ff" font-weight="750" font-size="13" text-anchor="middle"><text x="386" y="273">A</text><text x="386" y="447">B</text></g>
+<g font-weight="700" font-size="16"><text x="415" y="264">Worker A · Codex</text><text x="415" y="438">Worker B · Codex</text></g>
+<g fill="#bfd2e7" font-size="13"><text x="415" y="286">Builder · worktree A</text><text x="415" y="460">Builder · worktree B</text></g>
+<g fill="#8de6c3" font-size="17" font-weight="750"><text x="603" y="224">Aguardando revisão</text><text x="603" y="398">Aguardando revisão</text></g>
+<g font-size="14"><text x="603" y="251">Modelo intermediário · esforço médio · 18.420 tokens*</text><text x="603" y="425">Modelo leve · esforço baixo · 9.650 tokens*</text><text x="603" y="275" fill="#bfd2e7">1/1 tarefa local · skill: lab-qualidade</text><text x="603" y="449" fill="#bfd2e7">1/1 tarefa local · skill: lab-qualidade</text><text x="603" y="309">Testes: desconto zero, integral e arredondamento.</text><text x="603" y="483">Testes: abaixo do mínimo, limite exato e valor inválido.</text></g>
+<text x="22" y="552" font-size="14" fill="#bfd2e7">* Valores simulados de entrada + saída. Entrega do worker não significa aceite da issue.</text>
+</g></svg>
