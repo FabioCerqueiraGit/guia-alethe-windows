@@ -1,27 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-labelledby="t d">
-<title id="t">Painel de orquestração Alethe com dados fictícios</title>
-<desc id="d">Duas issues de um laboratório de loja, ligadas aos seus workers Codex e à coluna de evidências, modelos e consumo ilustrativo.</desc>
-<defs><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#344d67"/></pattern></defs>
-<rect width="1080" height="580" rx="20" fill="#0e1824"/><rect width="1080" height="580" rx="20" fill="url(#grid)"/>
-<g font-family="Segoe UI, system-ui, sans-serif" fill="#f2f7ff">
-<rect x="20" y="18" width="1040" height="130" rx="16" fill="#223145" stroke="#4b6682"/>
-<text x="41" y="47" fill="#a9c4e2" font-size="13" font-weight="700" letter-spacing="1">LABORATÓRIO DE LOJA · ALETHE</text>
-<rect x="835" y="31" width="198" height="27" rx="13" fill="#112a33" stroke="#62a999"/>
-<text x="934" y="49" text-anchor="middle" fill="#a5e9da" font-size="12" font-weight="700" letter-spacing="1">DADOS FICTÍCIOS</text>
-<text x="39" y="88" font-size="32" font-weight="750">Primeira rodada de desenvolvimento</text>
-<text x="41" y="121" font-size="16" fill="#d0e0f0">Dois cards independentes, com modelos distintos e trabalho isolado por worktree.</text>
-<g fill="#bcd1e8" font-size="13" font-weight="700" letter-spacing="1.2"><text x="26" y="180">ISSUE E PR</text><text x="359" y="180">WORKER</text><text x="588" y="180">MODELO, CONSUMO E EVIDÊNCIAS</text></g>
-<g fill="none" stroke="#65cfb2" stroke-width="2"><path d="M320 272h31m202 0h31"/><path d="M320 446h31m202 0h31"/></g>
-<g fill="#65cfb2"><circle cx="350" cy="272" r="4"/><circle cx="583" cy="272" r="4"/><circle cx="350" cy="446" r="4"/><circle cx="583" cy="446" r="4"/></g>
-<g fill="#223145" stroke="#4b6682"><rect x="20" y="224" width="300" height="96" rx="14"/><rect x="351" y="230" width="202" height="84" rx="14"/><rect x="584" y="195" width="476" height="154" rx="14"/><rect x="20" y="398" width="300" height="96" rx="14"/><rect x="351" y="404" width="202" height="84" rx="14"/><rect x="584" y="369" width="476" height="154" rx="14"/></g>
-<g font-size="14" fill="#a9d9ff"><text x="39" y="252">Issue #101 · PR #201</text><text x="39" y="426">Issue #102 · PR #202</text></g>
-<g font-size="18" font-weight="700"><text x="39" y="281">Calcular desconto do pedido</text><text x="39" y="455">Avisar quando repor estoque</text></g>
-<g font-size="13" fill="#bfd2e7"><text x="39" y="303">Back-end · mudança e testes</text><text x="39" y="477">Back-end · mudança e testes</text></g>
-<g fill="#14263a" stroke="#78a6cf"><rect x="368" y="250" width="36" height="36" rx="9"/><rect x="368" y="424" width="36" height="36" rx="9"/></g>
-<g fill="#a9d9ff" font-weight="750" font-size="13" text-anchor="middle"><text x="386" y="273">A</text><text x="386" y="447">B</text></g>
-<g font-weight="700" font-size="16"><text x="415" y="264">Worker A · Codex</text><text x="415" y="438">Worker B · Codex</text></g>
-<g fill="#bfd2e7" font-size="13"><text x="415" y="286">Builder · worktree A</text><text x="415" y="460">Builder · worktree B</text></g>
-<g fill="#8de6c3" font-size="17" font-weight="750"><text x="603" y="224">Aguardando revisão</text><text x="603" y="398">Aguardando revisão</text></g>
-<g font-size="14"><text x="603" y="251">Modelo intermediário · esforço médio · 18.420 tokens*</text><text x="603" y="425">Modelo leve · esforço baixo · 9.650 tokens*</text><text x="603" y="275" fill="#bfd2e7">1/1 tarefa local · skill: lab-qualidade</text><text x="603" y="449" fill="#bfd2e7">1/1 tarefa local · skill: lab-qualidade</text><text x="603" y="309">Testes: desconto zero, integral e arredondamento.</text><text x="603" y="483">Testes: abaixo do mínimo, limite exato e valor inválido.</text></g>
-<text x="22" y="552" font-size="14" fill="#bfd2e7">* Valores simulados de entrada + saída. Entrega do worker não significa aceite da issue.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 850" width="1320" height="850" role="img" aria-labelledby="title desc">
+<title id="title">Cinco frentes, cinco agentes: painel ilustrativo de orquestração Alethe</title>
+<desc id="desc">Cinco cards fictícios, ligados da esquerda para a direita aos agentes Dev, QA, UX/UI, Revisor e Release, com status diferentes e exemplos de métricas simuladas.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b182c"/><stop offset="1" stop-color="#0b1122"/></linearGradient>
+<linearGradient id="hero" x2="1" y2="0.8"><stop stop-color="#142745"/><stop offset="1" stop-color="#1b2442"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#182844"/><stop offset="1" stop-color="#101e33"/></linearGradient>
+<pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2b4160"/></pattern>
+<filter id="shadow" x="-15%" y="-40%" width="130%" height="180%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#010614" flood-opacity=".45"/></filter>
+</defs>
+<rect width="1320" height="850" rx="26" fill="url(#bg)"/><rect width="1320" height="850" rx="26" fill="url(#dots)" opacity=".7"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#edf4ff">
+<rect x="29" y="26" width="1262" height="166" rx="21" fill="url(#hero)" stroke="#436085"/>
+<path d="M53 49h90" stroke="#66d8ff" stroke-width="3" stroke-linecap="round"/>
+<text x="55" y="76" fill="#9edaff" font-size="14" font-weight="750" letter-spacing="2.5">ALETHE × CODEX</text>
+<text x="52" y="124" font-size="45" font-weight="750" letter-spacing="-1.6">Cinco frentes. Cinco agentes.</text>
+<text x="55" y="160" fill="#c5d7ee" font-size="20">Um painel para ver quem faz o quê, qual modelo usa e o que falta para entregar.</text>
+<rect x="1005" y="55" width="254" height="39" rx="19.5" fill="#122b44" stroke="#4e86a0"/>
+<circle cx="1028" cy="74.5" r="4.5" fill="#78dcff"/><text x="1041" y="80" font-size="14" fill="#bae9ff" font-weight="700" letter-spacing="1.1">DEMONSTRAÇÃO FICTÍCIA</text>
+<g fill="#a8c0dd" font-size="15" font-weight="700" letter-spacing="2"><text x="42" y="229">01  ·  CARD</text><text x="469" y="229">02  ·  AGENTE</text><text x="820" y="229">03  ·  STATUS E EVIDÊNCIAS</text></g>
+<g>
+<path d="M415 296h47m305 0h47" stroke="#63bcff" stroke-width="2" opacity=".7"/>
+<circle cx="457" cy="296" r="4" fill="#63bcff"/><circle cx="810" cy="296" r="4" fill="#63bcff"/>
+<g fill="url(#panel)" stroke="#395273" filter="url(#shadow)"><rect x="30" y="249" width="385" height="94" rx="14"/><rect x="462" y="249" width="305" height="94" rx="14"/><rect x="814" y="249" width="476" height="94" rx="14"/></g>
+<rect x="30" y="260" width="3" height="72" rx="1.5" fill="#63bcff"/>
+<text x="51" y="272" fill="#a8cfff" font-size="14" font-weight="700">ISSUE #101</text>
+<text x="51" y="300" font-size="22" font-weight="700">Desconto no pedido</text>
+<text x="51" y="324" fill="#c3d5ed" font-size="15">Implementar a regra de desconto</text>
+<rect x="480" y="272" width="47" height="47" rx="13" fill="#63bcff" fill-opacity=".13" stroke="#63bcff" stroke-opacity=".65"/>
+<text x="503.5" y="302" text-anchor="middle" fill="#63bcff" font-size="16" font-weight="750">01</text>
+<text x="544" y="291" font-size="21" font-weight="750">Agente Dev</text>
+<text x="544" y="316" fill="#c3d5ed" font-size="15">Implementação · Codex</text>
+<rect x="832" y="260" width="172" height="26" rx="13" fill="#63bcff" fill-opacity=".13"/>
+<circle cx="846" cy="273" r="4" fill="#63bcff"/>
+<text x="857" y="278" fill="#63bcff" font-size="15" font-weight="750">Em execução</text>
+<text x="832" y="306" font-size="16" font-weight="650">Intermediário · 12.480 tokens</text>
+<text x="832" y="327" fill="#c3d5ed" font-size="15">1/2 subtarefas · testes em andamento</text></g>
+<g>
+<path d="M415 406h47m305 0h47" stroke="#58e5ba" stroke-width="2" opacity=".7"/>
+<circle cx="457" cy="406" r="4" fill="#58e5ba"/><circle cx="810" cy="406" r="4" fill="#58e5ba"/>
+<g fill="url(#panel)" stroke="#395273" filter="url(#shadow)"><rect x="30" y="359" width="385" height="94" rx="14"/><rect x="462" y="359" width="305" height="94" rx="14"/><rect x="814" y="359" width="476" height="94" rx="14"/></g>
+<rect x="30" y="370" width="3" height="72" rx="1.5" fill="#58e5ba"/>
+<text x="51" y="382" fill="#a8cfff" font-size="14" font-weight="700">ISSUE #102</text>
+<text x="51" y="410" font-size="22" font-weight="700">Alerta de reposição</text>
+<text x="51" y="434" fill="#c3d5ed" font-size="15">Validar cenários de estoque</text>
+<rect x="480" y="382" width="47" height="47" rx="13" fill="#58e5ba" fill-opacity=".13" stroke="#58e5ba" stroke-opacity=".65"/>
+<text x="503.5" y="412" text-anchor="middle" fill="#58e5ba" font-size="16" font-weight="750">02</text>
+<text x="544" y="401" font-size="21" font-weight="750">Agente QA</text>
+<text x="544" y="426" fill="#c3d5ed" font-size="15">Testes · Codex</text>
+<rect x="832" y="370" width="172" height="26" rx="13" fill="#58e5ba" fill-opacity=".13"/>
+<circle cx="846" cy="383" r="4" fill="#58e5ba"/>
+<text x="857" y="388" fill="#58e5ba" font-size="15" font-weight="750">Concluído</text>
+<text x="832" y="416" font-size="16" font-weight="650">Leve · 7.290 tokens</text>
+<text x="832" y="437" fill="#c3d5ed" font-size="15">3/3 verificações aprovadas</text></g>
+<g>
+<path d="M415 516h47m305 0h47" stroke="#c3a7ff" stroke-width="2" opacity=".7"/>
+<circle cx="457" cy="516" r="4" fill="#c3a7ff"/><circle cx="810" cy="516" r="4" fill="#c3a7ff"/>
+<g fill="url(#panel)" stroke="#395273" filter="url(#shadow)"><rect x="30" y="469" width="385" height="94" rx="14"/><rect x="462" y="469" width="305" height="94" rx="14"/><rect x="814" y="469" width="476" height="94" rx="14"/></g>
+<rect x="30" y="480" width="3" height="72" rx="1.5" fill="#c3a7ff"/>
+<text x="51" y="492" fill="#a8cfff" font-size="14" font-weight="700">ISSUE #103</text>
+<text x="51" y="520" font-size="22" font-weight="700">Finalização da compra</text>
+<text x="51" y="544" fill="#c3d5ed" font-size="15">Desenhar o estado vazio</text>
+<rect x="480" y="492" width="47" height="47" rx="13" fill="#c3a7ff" fill-opacity=".13" stroke="#c3a7ff" stroke-opacity=".65"/>
+<text x="503.5" y="522" text-anchor="middle" fill="#c3a7ff" font-size="16" font-weight="750">03</text>
+<text x="544" y="511" font-size="21" font-weight="750">Agente UX/UI</text>
+<text x="544" y="536" fill="#c3d5ed" font-size="15">Experiência · Codex</text>
+<rect x="832" y="480" width="172" height="26" rx="13" fill="#c3a7ff" fill-opacity=".13"/>
+<circle cx="846" cy="493" r="4" fill="#c3a7ff"/>
+<text x="857" y="498" fill="#c3a7ff" font-size="15" font-weight="750">Na fila</text>
+<text x="832" y="526" font-size="16" font-weight="650">Leve · tokens ainda não medidos</text>
+<text x="832" y="547" fill="#c3d5ed" font-size="15">Inicia após a aprovação do fluxo</text></g>
+<g>
+<path d="M415 626h47m305 0h47" stroke="#ffd185" stroke-width="2" opacity=".7"/>
+<circle cx="457" cy="626" r="4" fill="#ffd185"/><circle cx="810" cy="626" r="4" fill="#ffd185"/>
+<g fill="url(#panel)" stroke="#395273" filter="url(#shadow)"><rect x="30" y="579" width="385" height="94" rx="14"/><rect x="462" y="579" width="305" height="94" rx="14"/><rect x="814" y="579" width="476" height="94" rx="14"/></g>
+<rect x="30" y="590" width="3" height="72" rx="1.5" fill="#ffd185"/>
+<text x="51" y="602" fill="#a8cfff" font-size="14" font-weight="700">ISSUE #104</text>
+<text x="51" y="630" font-size="22" font-weight="700">Resumo do pedido</text>
+<text x="51" y="654" fill="#c3d5ed" font-size="15">Revisar mudança na PR #204</text>
+<rect x="480" y="602" width="47" height="47" rx="13" fill="#ffd185" fill-opacity=".13" stroke="#ffd185" stroke-opacity=".65"/>
+<text x="503.5" y="632" text-anchor="middle" fill="#ffd185" font-size="16" font-weight="750">04</text>
+<text x="544" y="621" font-size="21" font-weight="750">Agente Revisor</text>
+<text x="544" y="646" fill="#c3d5ed" font-size="15">Revisão · Codex</text>
+<rect x="832" y="590" width="172" height="26" rx="13" fill="#ffd185" fill-opacity=".13"/>
+<circle cx="846" cy="603" r="4" fill="#ffd185"/>
+<text x="857" y="608" fill="#ffd185" font-size="15" font-weight="750">Em revisão</text>
+<text x="832" y="636" font-size="16" font-weight="650">Robusto · 9.840 tokens</text>
+<text x="832" y="657" fill="#c3d5ed" font-size="15">Diff e critérios em conferência</text></g>
+<g>
+<path d="M415 736h47m305 0h47" stroke="#ff9faf" stroke-width="2" opacity=".7"/>
+<circle cx="457" cy="736" r="4" fill="#ff9faf"/><circle cx="810" cy="736" r="4" fill="#ff9faf"/>
+<g fill="url(#panel)" stroke="#395273" filter="url(#shadow)"><rect x="30" y="689" width="385" height="94" rx="14"/><rect x="462" y="689" width="305" height="94" rx="14"/><rect x="814" y="689" width="476" height="94" rx="14"/></g>
+<rect x="30" y="700" width="3" height="72" rx="1.5" fill="#ff9faf"/>
+<text x="51" y="712" fill="#a8cfff" font-size="14" font-weight="700">ISSUE #105</text>
+<text x="51" y="740" font-size="22" font-weight="700">Build de homologação</text>
+<text x="51" y="764" fill="#c3d5ed" font-size="15">Preparar pacote de demonstração</text>
+<rect x="480" y="712" width="47" height="47" rx="13" fill="#ff9faf" fill-opacity=".13" stroke="#ff9faf" stroke-opacity=".65"/>
+<text x="503.5" y="742" text-anchor="middle" fill="#ff9faf" font-size="16" font-weight="750">05</text>
+<text x="544" y="731" font-size="21" font-weight="750">Agente Release</text>
+<text x="544" y="756" fill="#c3d5ed" font-size="15">Entrega · Codex</text>
+<rect x="832" y="700" width="172" height="26" rx="13" fill="#ff9faf" fill-opacity=".13"/>
+<circle cx="846" cy="713" r="4" fill="#ff9faf"/>
+<text x="857" y="718" fill="#ff9faf" font-size="15" font-weight="750">Bloqueado</text>
+<text x="832" y="746" font-size="16" font-weight="650">Intermediário · 3.120 tokens</text>
+<text x="832" y="767" fill="#c3d5ed" font-size="15">Aguardando o CI da branch</text></g>
+<text x="31" y="827" fill="#b3c5dc" font-size="15">Dados simulados · tokens de entrada + saída · status do agente não equivale ao aceite da issue.</text>
 </g></svg>
