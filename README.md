@@ -21,6 +21,10 @@ No domingo à noite, em vez de abrir várias conversas para descobrir onde cada 
 
 Preparei este material com cuidado para usar nos meus próprios projetos e estou compartilhando com vocês. **A cada descoberta, pretendo incorporar o que funcionar.** Acompanhe o [histórico de atualizações](https://github.com/FabioCerqueiraGit/guia-alethe-windows/commits/main/) para ver o que evoluiu. Bom laboratório!
 
+![Painel Alethe descaracterizado: duas issues ligadas a seus workers, modelos, esforço, tokens e evidências de teste](docs/imagens/painel-rodada-descaracterizado.svg)
+
+*Reconstituição do painel de uma rodada Alethe. Projeto, cards, PRs e métricas foram substituídos por exemplos fictícios. Os valores não representam consumo real nem demonstram economia entre modelos.*
+
 > **Você vai fazer:** preparar o Windows, criar duas issues na sua cópia, atribuir um modelo e um escopo a cada worker, rodar em paralelo e levar o resultado revisado até uma PR. O código da loja fictícia não precisa de banco de dados, Docker nem serviços externos.
 
 > **Você não vai fazer:** publicar em produção, passar credenciais aos workers nem deixar um bot fazer merge só porque ele disse que terminou. A execução usa a conta e a cota disponíveis no seu Codex.
