@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" role="img" aria-labelledby="titulo detalhe"><title id="titulo">Alethe no PowerShell</title><desc id="detalhe">Reconstituição da saída validada: dois workers isolados, em prévia, nenhum iniciado.</desc><rect width="1040" height="390" rx="24" fill="#0e1928"/><rect x="25" y="26" width="990" height="338" rx="16" fill="#17283b" stroke="#49637e"/>
+<g font-family="Segoe UI, sans-serif" fill="#edf5ff">
+<circle cx="55" cy="54" r="5" fill="#80e3c4"/><circle cx="73" cy="54" r="5" fill="#79b8f4"/><circle cx="91" cy="54" r="5" fill="#ffca7c"/>
+<text x="112" y="59" font-size="14">Windows PowerShell</text>
+<text x="57" y="112" font-size="23" font-weight="700">Prévia da primeira rodada</text>
+<text x="57" y="142" font-size="15" fill="#b5c9dd">Evidência verificada no laboratório · saída resumida</text>
+</g>
+<g font-family="Consolas, monospace" font-size="16" fill="#dbedff">
+<text x="58" y="186">PS&gt; python $Alethe validate $planFile</text>
+<text x="58" y="215" fill="#80e3c4">valid: true</text>
+<text x="58" y="251">PS&gt; python $Alethe dry-run $planFile</text>
+<text x="58" y="281" fill="#ffca7c">dryRun: true</text>
+<text x="58" y="311">strategy: parallel  |  maxConcurrent: 2</text>
+</g>
+<rect x="600" y="157" width="374" height="167" rx="13" fill="#0d1d2f" stroke="#49637e"/>
+<g font-family="Segoe UI, sans-serif" fill="#edf5ff" font-size="16">
+<text x="624" y="188" font-weight="700">Como interpretar</text>
+<text x="624" y="223">01 · Dois workers isolados no plano</text>
+<text x="624" y="256">02 · Modelos e esforços distintos</text>
+<text x="624" y="289" fill="#ffca7c">03 · Nenhum worker executado</text>
+</g></svg>
