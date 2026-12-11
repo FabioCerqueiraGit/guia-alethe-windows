@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "onboarded": true,
+  "backend": "skill",
+  "defaultStrategy": "parallel",
+  "providerSwitch": "never",
+  "providerOrder": [
+    "codex"
+  ],
+  "conserveProviders": [],
+  "maxWorkers": 2,
+  "maxConcurrent": 2,
+  "budget": {
+    "maxCalls": 2,
+    "maxWallSeconds": 1200
+  },
+  "modelTiers": {},
+  "trust": {
+    "allowUnsafe": false,
+    "cwdRoots": [],
+    "workerEnv": []
+  }
+}
